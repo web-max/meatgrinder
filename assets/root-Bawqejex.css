@@ -1,0 +1,70 @@
+/* THE ROOT: attention, warnings in the field, stolen discoveries, the choice of the enemy, the end. Pale and cold where the rest of the interface is warm */
+:root{--root:#a9ccd3;--rootd:#5f7d84}
+/* ---------- how much of itself it spends on you */
+#ui .ratt{position:absolute;right:0;top:66px;width:212px;height:46px;padding:7px 11px 6px;display:grid;grid-template-columns:1fr auto;grid-template-rows:auto 1fr;align-items:center;gap:5px 8px;border-right:3px solid var(--rootd);text-align:left}
+.ratt span{font-size:13px;font-weight:700;font-stretch:84%;letter-spacing:.09em;color:var(--root);white-space:nowrap}.ratt b{font:400 19px/1 var(--st);color:var(--bone);font-variant-numeric:tabular-nums}
+.ratt .ab{grid-column:1/-1;position:relative;height:7px;background:#000b}.ratt .ab i{position:absolute;inset:0;background:var(--root);transform:scaleX(0);transform-origin:left;transition:transform .6s}.ratt .ab u{position:absolute;top:-2px;width:2px;height:11px;background:#14150f;box-shadow:1px 0 0 #a9ccd355}.ratt .ab u.on{background:var(--bone)}
+#ui .ratt.dn{background:var(--bone)}#ui .ratt.dn :is(b,span){color:var(--ink)}#ui .ratt::after{content:'';position:absolute;inset:-5px 0}.ratt.up{animation:rup 1.1s 3}@keyframes rup{40%{box-shadow:0 0 0 2px var(--root),0 0 26px #a9ccd366}}
+.rooted .feed{top:118px}.rooted.standing .ratt{top:90px!important}.rooted.standing .feed{top:142px}.hud.over .ratt,.sb .ratt{display:none!important}
+#ui .ln.root{border-color:var(--root)!important;color:#dcebee}.call.root{padding:.24em 1.5em .3em;background:linear-gradient(90deg,rgba(7,10,11,0),rgba(7,10,11,.72) 16%,rgba(7,10,11,.72) 84%,rgba(7,10,11,0));color:#d6e8ec;letter-spacing:.01em;font-size:clamp(26px,4vw,50px)}.call.root span{color:var(--root)!important}
+/* ---------- signs in the field */
+.rlay{position:absolute;inset:0;overflow:hidden;pointer-events:none}#ui[data-view=paused] .rlay,#ui[data-view=none] .rlay{display:none}
+.rtag{position:absolute;left:0;top:0;width:0;height:0;will-change:transform}.rtag>div{position:absolute;bottom:0;left:0;transform:translateX(-50%);display:flex;align-items:center;gap:8px;height:30px;padding:0 10px 0 7px;background:rgba(12,16,17,.9);border:1px solid var(--rootd);white-space:nowrap;font:700 14px/1 var(--sa);color:#dcebee}.rtag .ic{width:20px;height:20px;color:var(--root)}.rtag em{font:400 19px/1 var(--st);color:var(--root);font-style:normal;min-width:11px;text-align:center}.rtag em:empty{display:none}
+.rtag .hpb{position:absolute;left:0;bottom:-5px;height:4px;width:100%;background:var(--root);transform-origin:left}.rtag.hot>div{background:#a32312;border-color:#ff8b6c;color:#fff}.rtag.hot :is(.ic,em){color:#fff}.rtag.good>div{border-color:var(--t0);background:rgba(12,24,38,.92)}.rtag.good :is(.ic,em){color:#9fd0ff}
+/* ---------- a use of something stolen */
+#ui .rst{position:absolute;right:0;bottom:calc(100% + 59px);width:46px;height:46px;display:grid;place-items:center;color:#d6e8ec;border-color:var(--root)!important;box-shadow:0 0 0 1px var(--root),0 0 18px #a9ccd340!important;line-height:1}#ui .rst.b2{right:52px}#ui .rst .ic{width:27px;height:27px}#ui .rst em{position:absolute;right:2px;bottom:2px;font:700 13px/1 var(--sa);color:var(--bone)}#ui .rst.on{background:var(--root);color:#101517}#ui .rst.on em{color:#101517}#ui .rst.dn{background:var(--bone);color:var(--ink)}#ui .rst.new{animation:rup 1s 6}
+.rco .rst{bottom:calc(100% + 114px)!important}#ui[data-view=possess] .rst{display:none!important}
+.rtip{border-color:var(--root)!important}.tip:not([hidden])~.rtip{display:none!important}
+/* ---------- which enemy */
+.foes{margin-bottom:14px;display:grid;grid-template-columns:repeat(2,minmax(0,430px));gap:10px}#ui .foes .foe{height:116px;overflow:hidden;border:2px solid var(--line);background:#14150f center/cover;display:flex;flex-direction:column;justify-content:flex-end;padding:0 12px 9px;touch-action:pan-y;text-align:left}#ui .foes .foe::before{content:'';position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,9,6,.94),rgba(8,9,6,.45) 46%,transparent 78%)}
+.foes .foe>*{position:relative}.foes .foe b{font:400 23px/1 var(--st);color:#eee4cd}.foes .foe span{font-size:14px;font-weight:500;line-height:1.2;margin-top:5px;color:#cfc5ae}#ui .foes .foe.on{border-color:var(--amber)}#ui .foes .foe.on b{color:#fff}#ui .foes .foe.r.on{border-color:var(--root)}#ui .foes .foe.r.on b{color:#e3f0f2}#ui .foes .foe:not(.on){filter:saturate(.8) brightness(.94)}#ui .foes .foe::after{position:absolute;right:0;top:0;padding:5px 9px 4px;font:700 13px/1 var(--sa);letter-spacing:.06em}#ui .foes .foe.on::after{content:'YOUR ENEMY';background:var(--amber);color:#1b1206}#ui .foes .foe.r::after{content:'NEW';background:#0b0f10d9;color:var(--root)}#ui .foes .foe.r.on::after{content:'YOUR ENEMY';background:var(--root);color:#101517}#ui .foes .foe.dn{filter:brightness(1.35)}@media(hover:hover){#ui .foes .foe:not(.on):hover{filter:none}}
+.row.wide{grid-template-columns:minmax(120px,190px) 1fr}.foes.small{grid-column:1/-1;gap:8px;margin-bottom:0}#ui .foes.small .foe{height:58px;padding:0 10px 7px}#ui .foes.small .foe span{display:none}#ui .foes.small .foe b{font-size:17px}
+/* ---------- the end */
+.rend{font:400 clamp(20px,3vw,32px)/1.1 var(--st)!important;color:var(--root);text-align:left;padding:2px 0;letter-spacing:.01em}.ebox.low .rend{font-size:18px!important;padding:0}
+/* ---------- first person */
+.fh .h-att{display:flex;align-items:center;gap:calc(6*var(--u));margin-top:calc(8*var(--u));font-size:calc(11.5*var(--u));font-weight:700;letter-spacing:.08em;color:var(--root);white-space:nowrap}.fh .h-att i{flex:1;height:calc(3*var(--u));background:rgba(0,0,0,.5);overflow:hidden}.fh .h-att u{display:block;height:100%;background:var(--root);transform-origin:left}
+.fh.rlie{--us:#dd7350;--them:#8fbbdb}.fh.rlie .h-att{color:#fff;animation:rlis 2.6s infinite}@keyframes rlis{50%{letter-spacing:.3em;opacity:.55}}.rfalse{position:absolute;left:0;top:0;width:0;height:0;opacity:0;transition:opacity .5s;color:#ff6b45;font:700 12px/1 var(--sa)}.rfalse svg{position:absolute;left:-7px;top:-12px;width:14px;height:12px}.rfalse span{position:absolute;left:-40px;width:80px;bottom:14px;text-align:center;color:#e6dfce;text-shadow:0 0 2px #000,0 0 3px #000}
+@media(min-width:561px) and (max-width:900px) and (min-height:501px){.rooted.standing .ratt{top:122px!important}.rooted.standing .feed{top:174px}}
+@media(max-height:500px){.fh .h-att{margin:calc(5*var(--u)) 0 0 calc(78*var(--u))}.fh .h-att i{display:none}.call.root{font-size:26px}.foes{margin-bottom:8px}#ui .ratt{top:54px;width:160px;height:32px;padding:4px 8px 4px;gap:3px 6px}#ui .ratt::after{inset:-6px 0}.ratt span{font-size:12px;letter-spacing:.05em}.ratt b{font-size:15px}.ratt .ab{height:5px}.ratt .ab u{height:9px}.rooted .feed{top:92px}.rooted.standing .ratt{top:72px!important}.rooted.standing .feed{top:110px}#ui[data-view=possess] .ratt{right:94px}.rtag>div{height:26px;font-size:12px;gap:6px;padding:0 8px 0 5px}.rtag .ic{width:17px;height:17px}.rtag em{font-size:16px}#ui .rst{bottom:calc(100% + 57px)}#ui .foes .foe{height:84px;padding-bottom:6px}#ui .foes .foe b{font-size:18px}#ui .foes .foe span{font-size:13px;margin-top:3px}#ui .foes.small .foe{height:46px}.rooted .hud:has(.call.two.on) .ratt{opacity:0}}
+@media(max-width:560px){#ui .ratt{right:auto;left:62px;top:168px;width:178px;height:38px}.rooted .feed{top:272px}.rooted.standing .ratt{top:168px!important}.rooted.standing .feed{top:294px}.row.wide{grid-template-columns:1fr}#ui .foes .foe{height:104px;padding:0 9px 8px}#ui .foes .foe b{font-size:18px}#ui .foes .foe span{font-size:13px}#ui .rst{bottom:auto;top:calc(100% + 60px)}.rco .rst{bottom:auto!important;top:calc(100% + 60px)}}
+@media(prefers-reduced-motion:reduce){.ratt.up,#ui .rst.new,.fh.rlie .h-att{animation:none}}
+.rw{color:var(--root)}
+/* the sign of FORESIGHT is a button: a finger's height, over the field, under the panels */
+.rtag.tap>div{pointer-events:auto;cursor:pointer;height:36px}.rtag.tap>div::after{content:"";position:absolute;inset:-7px -6px}.rtag.tap>div:active{background:#d8341c}
+.call.root span b{display:inline-block;min-width:1.1em;color:#fff;font-weight:400}
+/* feed and headline never share a line: while a headline is up the feed starts below it */
+.rooted .feed{transition:top .16s}@media(max-height:500px){.rooted:has(.call.two.on) .ratt{opacity:0}}
+
+/* the lobby: who waits on the other side, for the guest too */
+.setc.vsr{border-color:var(--rootd)}.sum .fsay{margin:6px 0 8px!important;color:#dcebee;font-size:15px;line-height:1.25}
+
+.rtag .ar{display:none;width:14px;height:16px;background:var(--root);clip-path:polygon(0 0,100% 50%,0 100%)}.rtag.far .ar{display:block}.rtag.hot .ar{background:#fff}
+.rquiet .tip{visibility:hidden}
+
+/* the card behind the ATTENTION chip: three lines. Its place is set by RootUI.column() */
+#ui .rcard{position:absolute;right:auto;top:118px;width:330px;max-width:calc(100% - 8px);padding:9px 12px 10px;display:grid;grid-template-columns:auto 1fr;gap:5px 10px;align-items:baseline;text-align:left;border-right:3px solid var(--root);z-index:2}#ui .rcard[hidden]{display:none}
+.rcard b{grid-column:1/-1;font:400 16px/1.15 var(--st);color:var(--bone);text-transform:uppercase;letter-spacing:.01em}.rcard i{font-style:normal;font-size:13px;font-weight:700;letter-spacing:.05em;color:var(--root);white-space:nowrap}.rcard span{font-size:14.5px;line-height:1.22;color:#dcebee;font-weight:500}
+.rooted:has(.rcard:not([hidden])) .rtip{display:none!important}
+/* it holds every place: a count that is a button */
+#ui .rhold{position:absolute;left:50%;transform:translateX(-50%);height:44px;padding:0 6px 0 14px;display:flex;align-items:center;gap:10px;white-space:nowrap;background:rgba(12,16,17,.94);border:2px solid var(--root);color:#dcebee;font-size:15px;font-weight:700;z-index:2}#ui .rhold[hidden]{display:none}.rhold .ic{display:none}.rhold b{font:400 22px/1 var(--st);color:#fff;min-width:2.1em;text-align:right;font-variant-numeric:tabular-nums}.rhold b:empty{display:none}.rhold em{font:400 19px/30px var(--st);width:32px;height:30px;text-align:center;background:var(--root);color:#101614}.rhold em:empty{display:none}#ui .rhold.late{background:#a32312;border-color:#ff8b6c}#ui .rhold.dn{background:var(--bone);color:var(--ink)}.hud.over .rhold,.hud.over .rcard,.sb .rhold{display:none!important}
+.rheld :is(.tip,.wall){display:none!important}
+@media(max-height:500px){#ui .rcard{width:290px;padding:6px 10px 7px;gap:2px 8px}.rcard b{font-size:14px}.rcard i{font-size:12px}.rcard span{font-size:13px}.rooted:has(.rcard:not([hidden])) .feed{opacity:0;pointer-events:none}#ui .rhold{height:36px;font-size:13px;padding:0 4px 0 10px;gap:7px}#ui .rhold::after{content:'';position:absolute;inset:-5px 0}.rhold b{font-size:18px}.rhold em{line-height:26px;height:26px;width:28px;font-size:16px}.rooted:has(.call.two.on) .ratt{pointer-events:none}}
+@media(max-width:560px){#ui .rcard{width:300px}.rooted:has(.rcard:not([hidden])) .feed{opacity:0;pointer-events:none}#ui .rhold{font-size:12px;padding:0 4px 0 8px;gap:6px;max-width:calc(100% - 8px)}}
+/* the outbreak: the sick man on his squad card, and the player's own sickness (ui/plague.js) */
+#ui .sq>.vir{position:absolute;left:4px;right:5px;bottom:11px;height:4px;background:#000c;display:none}
+#ui .sq.sick>.vir{display:block}
+.sq>.vir i{display:block;height:100%;background:#8fe03c;transform-origin:left}
+#ui .sq.sick{border-color:#8fe03c}
+.rvir{position:absolute;left:50%;top:calc(env(safe-area-inset-top,0px) + clamp(74px,19vh,176px));transform:translateX(-50%);min-width:clamp(230px,23vw,340px);white-space:nowrap;padding:7px 14px 8px;box-sizing:border-box;background:rgba(10,12,8,.72);border-bottom:2px solid currentColor;text-align:center;pointer-events:none;color:#8fe03c;font:400 clamp(20px,2.1vw,30px)/1.1 "Saira Stencil One",var(--sa);text-shadow:0 1px 3px #000,0 0 2px #000;z-index:4}
+.rvir[hidden]{display:none}
+.rvir b{font-weight:400}
+.rvir div{position:relative;height:8px;margin:4px 0;background:#000c}
+.rvir i{display:block;height:100%;background:#8fe03c;transform-origin:left}
+.rvir u{position:absolute;top:-2px;bottom:-2px;width:2px;background:#fff}
+.rvir span{display:block;font:700 clamp(13px,1.15vw,17px)/1.2 var(--sa);color:#e8ecd8}
+.rvir.gone,.rvir.grab{color:#ff4a2e}
+.rvir.grab div{display:none}
+@media(max-height:500px){.call.root{top:52px}}
+.rvir.gone i{background:#c8d21e}
+/* how many rail turrets stand, of how many */
+#ui .card.rail .cnt{display:block;background:#0009;color:#e8ecd8;font-size:11px;min-width:24px;padding:0 2px}

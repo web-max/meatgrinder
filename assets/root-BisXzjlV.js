@@ -1,0 +1,1 @@
+var e="# Credits: the Root\n- Models (weaver, gnat, seed, manta, grazer, loom, choir, heart, fold anchor, growth, shard): own work, grown by script in Blender (`assets-src/root/`), no outside data.\n- Textures `root_c`, `root_n` (2048 and 512): own work, computed by `assets-src/root/tex.py`, no outside data.\n";export{e as default};

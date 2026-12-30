@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta name="robots" content="noindex"><meta name="description" content="A gory war game in your browser. Command the battle or fight it in first person."><meta property="og:type" content="website"><meta property="og:title" content="MEATGRINDER"><meta property="og:description" content="A gory war game in your browser. Command the battle or fight it in first person. Contains graphic violence."><meta property="og:url" content="https://web-max.github.io/meatgrinder/"><meta property="og:image" content="https://web-max.github.io/meatgrinder/screenshots/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta charset="utf-8"><title>MEATGRINDER</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Meatgrinder"><meta name="theme-color" content="#0b0a08">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon-180.png"><link rel="icon" href="./icon-180.png">
+<style>
+html,body{margin:0;height:100%;background:#0b0a08;overflow:hidden;overscroll-behavior:none;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+#c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;outline:0}
+#load{position:fixed;inset:0;z-index:99;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:linear-gradient(rgba(10,8,6,.55),rgba(10,8,6,.8)),#14100c url(./title.jpg) center/cover;color:#d9cdb4;font:600 14px/1.4 "Saira Variable",system-ui,sans-serif;transition:opacity .6s}
+#load.off{opacity:0;pointer-events:none}#load.off>*{visibility:hidden}#load h1{margin:0;font:400 clamp(38px,9vw,96px)/1 "Saira Stencil One",Impact,sans-serif;letter-spacing:.03em;color:#e8dcc2}
+#load .lb{width:min(420px,70vw);height:6px;background:#2a241c}#load .lb i{display:block;height:100%;width:0;background:#b8402a;transition:width .25s}#load p{margin:0;opacity:.75;max-width:80vw;text-align:center}
+.bare #ui *{filter:none!important}.gfx{position:fixed;inset:0;width:100%;height:100%;display:block}
+#lost{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:rgba(10,8,6,.82);color:#d9cdb4;font:600 14px/1.4 "Saira Variable",system-ui,sans-serif;touch-action:none}#lost.over{z-index:98}#lost.under>*{display:none}#lost h1{margin:0;font:400 clamp(34px,7vw,76px)/1 "Saira Stencil One",Impact,sans-serif;letter-spacing:.03em;color:#e8dcc2}#lost .lb{width:min(420px,70vw);height:6px;background:#2a241c}#lost .lb i{display:block;height:100%;width:0;background:#b8402a;transition:width .15s}#lost p{margin:0;opacity:.75;letter-spacing:.12em;text-transform:uppercase}
+#poster{position:fixed;inset:0;background:#14100c url(./title.jpg) center/cover;transition:opacity .9s;pointer-events:none}#poster.off{opacity:0}
+</style>  <script type="module" crossorigin src="./assets/index-DEo6ustM.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three.core-B-1TOSGU.js">
+  <link rel="modulepreload" crossorigin href="./assets/util-Dr5aPFb4.js">
+  <link rel="modulepreload" crossorigin href="./assets/data-CBa7zQKI.js">
+  <link rel="modulepreload" crossorigin href="./assets/fp-BF_Y6Evf.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.webgpu-C3Lck-Ei.js">
+  <link rel="modulepreload" crossorigin href="./assets/avif-Cit7hElh.js">
+  <link rel="modulepreload" crossorigin href="./assets/regain-BD6XcBFR.js">
+  <link rel="modulepreload" crossorigin href="./assets/hd-D1wcIwo5.js">
+  <link rel="modulepreload" crossorigin href="./assets/surfaces-j6kykUY6.js">
+  <link rel="modulepreload" crossorigin href="./assets/load-uEmNd_Z7.js">
+  <link rel="modulepreload" crossorigin href="./assets/pick-bBBah9Je.js">
+  <link rel="modulepreload" crossorigin href="./assets/settings-COSHLD0D.js">
+  <link rel="modulepreload" crossorigin href="./assets/device-Br9GxpfP.js">
+  <link rel="modulepreload" crossorigin href="./assets/lean-B7YwSQyW.js">
+  <link rel="modulepreload" crossorigin href="./assets/preload-helper-R788qrqa.js">
+  <link rel="modulepreload" crossorigin href="./assets/core-B_bQNOVj.js">
+  <link rel="modulepreload" crossorigin href="./assets/vehicles-DrM61Mw6.js">
+  <link rel="modulepreload" crossorigin href="./assets/kit-CHmzM2XV.js">
+  <link rel="modulepreload" crossorigin href="./assets/possessed-Cqymyic2.js">
+  <link rel="modulepreload" crossorigin href="./assets/root-CJXU_3Gr.js">
+  <link rel="modulepreload" crossorigin href="./assets/manifest-BL4ozwjz.js">
+  <link rel="stylesheet" crossorigin href="./assets/settings-D7JLj7cH.css">
+  <link rel="stylesheet" crossorigin href="./assets/root-Bawqejex.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-dH5LMTxC.css">
+</head><body><canvas id="c"></canvas><div id="poster"></div><div id="ui"></div>
+<div id="load"><h1>MEATGRINDER</h1><div class="lb"><i id="lb"></i></div><p id="lt">Loading</p></div>
+<script>/* a program file was refused (busy server) or lost on the way: start again, at most 8 times */
+(function(){var K='mg.again',n=0,on=false;try{n=+sessionStorage.getItem(K)||0}catch(e){}
+function again(){if(on||n>=8)return;on=true;try{sessionStorage.setItem(K,n+1)}catch(e){return}setTimeout(function(){location.reload()},500+700*n+Math.random()*600)}
+addEventListener('error',function(e){var t=e.target;if(t&&t.tagName==='SCRIPT')again()},true);addEventListener('vite:preloadError',again);
+addEventListener('mg:ready',function(){n=0;try{sessionStorage.removeItem(K)}catch(e){}})})()</script></body></html>
